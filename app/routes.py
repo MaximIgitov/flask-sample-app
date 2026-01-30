@@ -25,3 +25,8 @@ def add_item():
     item = request.get_json()
     items.append(item)
     return {'message': 'Item added successfully'}, 201
+
+
+@app.route(/health, methods=[GET])
+def health():
+    return {status: ok}

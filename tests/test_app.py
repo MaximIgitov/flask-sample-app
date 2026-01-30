@@ -31,3 +31,7 @@ class TestAppRoutes(unittest.TestCase):
 if __name__ == '__main__':
     unittest.main()
 
+    def test_health_route(self):
+        response = self.app.get(/health)
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.get_json(), {status: ok})
